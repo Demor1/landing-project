@@ -1,11 +1,432 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="menu">
+        <a class="menu__item" href="#">Home</a>
+        <a class="menu__item" href="#">About</a>
+        <a class="menu__item" href="#">Portfolio</a>
+        <a class="menu__item" href="#">Services</a>
+        <a class="menu__item" href="#">Resume</a>
+        <a class="menu__item" href="#">Client</a>
+        <a class="menu__item" href="#">Blog</a>
+        <a class="menu__item" href="#">Contact</a>
+        <a href="#" class="menu__button btn">Download CV</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="main-banner">
+        <div class="main-banner__icons">
+          <a href="#"
+            ><img
+              class="main-banner__icons__item"
+              src="assets/linked.png"
+              alt="Linkedin"
+          /></a>
+          <a href="#"
+            ><img
+              class="main-banner__icons__item"
+              src="assets/instagram.png"
+              alt="Instagram"
+          /></a>
+          <a href="#"
+            ><img
+              class="main-banner__icons__item"
+              src="assets/behance.png"
+              alt="Behance"
+          /></a>
+        </div>
+        <div class="main-banner__content">
+          <h2 class="main-banner__content__welcome">welcome My Portfolio</h2>
+          <h1 class="main-banner__content__main-title">
+            Hello, i‘m Johan Deo <br />
+            <span style="color: #fe461c">Professional</span> Designer.
+          </h1>
+          <p class="main-banner__content__main-description">
+            Conveniently customize proactive web services for leveraged without
+            continualliery aggregate fricctionle ou wellies richard.
+          </p>
+          <div class="main-banner__content__btns">
+            <a class="main__banner__content__btn-hire btn" href="#">Hire Me</a>
+            <a class="main__banner__content__btn-item btn" href="#"
+              >Download CV</a
+            >
+          </div>
+        </div>
+        <div class="main-banner__content__img">
+          <img src="assets/main-banner.png" alt="main banner" />
+        </div>
+      </section>
+      <section class="about-section">
+        <div class="about-section__content__main">
+          <div class="about-section__img">
+            <img src="assets/shadow.png" alt="Shadow" />
+          </div>
+          <div class="about-section__content">
+            <a class="about-section__content__btn" href="#">About me</a>
+            <h2 class="about-section__content__title">Johan Deo</h2>
+            <p class="about-section__content__description">
+              I'm Graphic Designer,and I'm very passionate and dedicated to my
+              work With 20 years experience as a professional Photography, I
+              have lot of acquired the skills and knowledge necessary to make
+              your project a success. I enjoy every step the Photography
+              process,from discussion and collaboration.
+            </p>
+            <div class="about-section__content__dates">
+              <div class="about-section__content__left">
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Birthday:</span>
+                  <span class="about-section__content__born">15 April 1990</span>
+                </div>
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Website:</span>
+                  <span class="about-section__content__born">www.figma.com</span>
+                </div>
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Phone:</span>
+                  <span class="about-section__content__born">+4709993333</span>
+                </div>
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Study:</span>
+                  <span class="about-section__content__born">Harvard</span>
+                </div>
+              </div>
+              <div class="about-section__content__right">
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Dgree:</span>
+                  <span class="about-section__content__born">Master</span>
+                </div>
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Mail:</span>
+                  <span class="about-section__content__born">info@biophoto.com</span>
+                </div>
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Linkedin:</span>
+                  <span class="about-section__content__born">@bio</span>
+                </div>
+                <div class="about-section__content__item">
+                  <span class="about-section__content__bir">Freelance:</span>
+                  <span class="about-section__content__born">Available</span>
+                </div>
+              </div>
+            
+            </div>
+            <a class="menu__button btn" href="#">Download CV</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio-section">
+        <div class="portfolio__container">
+          <a href="#" class="portfolio__container__btn">Portfolio</a>
+          <h2 class="portfolio__container__title">Some Of My Creative Work</h2>
+          <ul class="portfolio__container__list">
+            <li class="portfolio__container__list__item">All</li>
+            <li class="portfolio__container__list__item">Mobile</li>
+            <li class="portfolio__container__list__item">Website</li>
+            <li class="portfolio__container__list__item">Animation</li>
+            <li class="portfolio__container__list__item">Exclusive</li>
+          </ul>
+          <div class="portfolio__container__mockup">
+            <div class="portfolio__container__mockup__merge">
+              <div class="portfolio__container__mockup__merge__item"></div>
+              <div class="portfolio__container__mockup__merge__item__big"></div>
+            </div>
+            <div class="portfolio__container__mockup__merge">
+              <div class="portfolio__container__mockup__merge__item__big">
+                <h2 class="portfolio__container__mockup__merge__item__big-text">Mobile Mockup Design</h2>
+                <p class="portfolio__container__mockup__merge__item__big-deck">existing solutions offer to solve ...</p>
+              </div>
+              <div class="portfolio__container__mockup__merge__item"></div>
+            </div>
+            <div class="portfolio__container__mockup__merge">
+              <div class="portfolio__container__mockup__merge__item"></div>
+              <div class="portfolio__container__mockup__merge__item__big"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="choose-section">
+        <div class="choose-section__container">
+          <div class="choose-section__container__text">
+            <a href="#" class="choose-section__container__btn">Why Choose Us</a>
+            <h2 class="choose-section__container__title">Our Work Services</h2>
+          </div>
+          <div class="choose-section__container__blocks">
+            <div class="choose-section__container__blocks__tile">
+              <img src="assets/pen.png" alt="" class="choose-section__container__blocks__tile-image">
+              <h3 class="choose-section__container__blocks__tile-title">Computer Graphic</h3>
+              <p class="choose-section__container__blocks__tile-desc">Conveniently and proacvenique and idene solutions easyuse enjoy collaboration... </p>
+              <a href="#" class="choose-section__container__blocks__tile-link">
+                <img src="assets/arrow-right.png" alt="" class="choose-section__container__blocks__tile-link-image">
+              </a>
+            </div>
+            <div class="choose-section__container__blocks__tile">
+              <img src="assets/desktop.png" alt="" class="choose-section__container__blocks__tile-image">
+              <h3 class="choose-section__container__blocks__tile-title">Web Development</h3>
+              <p class="choose-section__container__blocks__tile-desc">Conveniently and proacvenique and idene solutions easyuse enjoy collaboration... </p>
+              <a href="#" class="choose-section__container__blocks__tile-link">
+                <img src="assets/arrow-right.png" alt="" class="choose-section__container__blocks__tile-link-image">
+              </a>
+            </div>
+            <div class="choose-section__container__blocks__tile">
+              <img src="assets/desktopland.png" alt="" class="choose-section__container__blocks__tile-image">
+              <h3 class="choose-section__container__blocks__tile-title">UI/UX Design</h3>
+              <p class="choose-section__container__blocks__tile-desc">Conveniently and proacvenique and idene solutions easyuse enjoy collaboration... </p>
+              <a href="#" class="choose-section__container__blocks__tile-link">
+                <img src="assets/arrow-right.png" alt="" class="choose-section__container__blocks__tile-link-image">
+              </a>
+            </div>
+            <div class="choose-section__container__blocks__tile">
+              <img src="assets/curve.png" alt="" class="choose-section__container__blocks__tile-image">
+              <h3 class="choose-section__container__blocks__tile-title">Web Design</h3>
+              <p class="choose-section__container__blocks__tile-desc">Conveniently and proacvenique and idene solutions easyuse enjoy collaboration... </p>
+              <a href="#" class="choose-section__container__blocks__tile-link">
+                <img src="assets/arrow-right.png" alt="" class="choose-section__container__blocks__tile-link-image">
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="skill-section">
+        <div class="skill-section__container">
+  <div class="skill-section__container__content">
+    <a href="" class="skill-section__container__content-link">Resume</a>
+    <h3 class="skill-section__container__content-title">Skill & Experience</h3>
+
+    <div class="skill-section__container__content-tabs">
+      <button class="skill-section__container__content-tabs-button is-active">Design</button>
+      <button class="skill-section__container__content-tabs-button">Experience</button>
+      <button class="skill-section__container__content-tabs-button">Education</button>
+    </div>
+
+    <div class="skill-section__container__content__item">
+      <div class="skill-section__container__content__item__header">
+        <span class="skill-section__container__content__item__header-name">Adobe Illustrator</span>
+        <span class="skill-section__container__content__item__header-percent">90%</span>
+      </div>
+      <div class="skill-section__container__content__item-bar">
+        <div class="skill-section__container__content__item-bar-fill" style="width: 90%;"></div>
+      </div>
+    </div>
+
+    <div class="skill-section__container__content__item">
+      <div class="skill-section__container__content__item__header">
+        <span class="skill-section__container__content__item__header-name">Adobe Photoshop</span>
+        <span class="skill-section__container__content__item__header-percent">80%</span>
+      </div>
+      <div class="skill-section__container__content__item-bar">
+        <div class="skill-section__container__content__item-bar-fill" style="width: 80%;"></div>
+      </div>
+    </div>
+
+    <div class="skill-section__container__content__item">
+      <div class="skill-section__container__content__item__header">
+        <span class="skill-section__container__content__item__header-name">Adobe After Effects</span>
+        <span class="skill-section__container__content__item__header-percent">70%</span>
+      </div>
+      <div class="skill-section__container__content__item-bar">
+        <div class="skill-section__container__content__item-bar-fill" style="width: 70%;"></div>
+      </div>
+    </div>
+
+    <div class="skill-section__container__content__item">
+      <div class="skill-section__container__content__item__header">
+        <span class="skill-section__container__content__item__header-name">Figma</span>
+        <span class="skill-section__container__content__item__header-percent">60%</span>
+      </div>
+      <div class="skill-section__container__content__item-bar">
+        <div class="skill-section__container__content__item-bar-fill" style="width: 60%;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="skill-section__container__img">
+    <img class="skill-section__container__img" src="assets/shadow.png" alt="Shadow">
+  </div>
+</div>
+      </section>
+      <section class="test-section">
+  <div class="test-section__container">
+    <div class="test-section__container__header">
+      <a href="#" class="test-section__header-link">Testimonial</a>
+      <h3 class="test-section__header-title">What Our Client Say About us.</h3>
+    </div>
+
+    <div class="test-section__container__grid">
+      <div class="test-section__container__grid-card">
+        <div class="test-section__container__grid-icon">
+          <img src="assets/quotes.png" alt="">
+        </div>
+        <h3 class="test-section__container__grid-title">Dawn Johnson</h3>
+        <p class="test-section__container__grid-pos">Co Founder</p>
+        <p class="test-section__container__grid-desc">
+          Conveniently customize proactive web services leveraged without a continually aggregate.
+          Customize proactive web services.
+        </p>
+        <div class="test-section__container__grid-image">
+          <img src="assets/circle.png" alt="circle">
+        </div>
+      </div>
+
+      <div class="test-section__container__grid-card">
+        <div class="test-section__container__grid-icon">
+          <img src="assets/quotes.png" alt="">
+        </div>
+        <h3 class="test-section__container__grid-title">Dawn Johnson</h3>
+        <p class="test-section__container__grid-pos">Co Founder</p>
+        <p class="test-section__container__grid-desc">
+          Conveniently customize proactive web services leveraged without a continually aggregate.
+          Customize proactive web services.
+        </p>
+        <div class="test-section__container__grid-image">
+          <img src="assets/circle.png" alt="circle">
+        </div>
+      </div>
+
+      <div class="test-section__container__grid-card">
+        <div class="test-section__container__grid-icon">
+          <img src="assets/quotes.png" alt="">
+        </div>
+        <h3 class="test-section__container__grid-title">Dawn Johnson</h3>
+        <p class="test-section__container__grid-pos">Co Founder</p>
+        <p class="test-section__container__grid-desc">
+          Conveniently customize proactive web services leveraged without a continually aggregate.
+          Customize proactive web services.
+        </p>
+        <div class="test-section__container__grid-image">
+          <img src="assets/circle.png" alt="circle">
+        </div>
+      </div>
+    </div>
+  </div>
+      </section>
+
+      <section class="blog-section">
+        <div class="blog-section__container">
+          <div class="blog-section__container__text">
+            <a href="#" class="blog-section__container__text-link">Blog post</a>
+            <h3 class="blog-section__container__text-title">Our Latest Blog</h3>
+          </div>
+          <div class="blog-section__container__info">
+            <div class="blog-section__container__info-card">
+              <div class="blog-section__container__info-card-block"></div> 
+              <span class="blog-section__container__info-card-view"><img src="assets/admin.png" alt=""></span>
+              <h3 class="blog-section__container__info-card-title">Bankruptcy law the federal law</h3>
+              <p class="blog-section__container__info-card-description">Conveniently innovate web services user-centric before progressive architect distinctively.</p>
+            </div>
+            <div class="blog-section__container__info-card">
+              <div class="blog-section__container__info-card-block"></div> 
+              <span class="blog-section__container__info-card-view"><img src="assets/admin.png" alt=""></span>
+              <h3 class="blog-section__container__info-card-title">Bankruptcy law the federal law</h3>
+              <p class="blog-section__container__info-card-description">Conveniently innovate web services user-centric before progressive architect distinctively.</p>
+            </div>
+            <div class="blog-section__container__info-card">
+              <div class="blog-section__container__info-card-block"></div> 
+              <span class="blog-section__container__info-card-view"><img src="assets/admin.png" alt=""></span>
+              <h3 class="blog-section__container__info-card-title">Bankruptcy law the federal law</h3>
+              <p class="blog-section__container__info-card-description">Conveniently innovate web services user-centric before progressive architect distinctively.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="subscribe-container">
+        <div class="subscribe-container__main">
+            <div class="subscribe-container__subscribe">
+                <h2 class="subscribe-container__subscribe__title">Subscribe now</h2>
+                <h2 class="subscribe-container__subscribe__newsletter">Get My Newsletter</h2>
+                <p class="subscribe-container__subscribe__descr">Get latest news, updates, tips and trics in your inbox</p>
+            </div>
+            <div class="subscribe-container__input">
+                <input class="subscribe-container__input-item" type="text" placeholder="Enter your Email">
+                <a class="subscribe-container__input-item-btn" href="#">Subscribe</a>
+            </div>
+        </div>
+      </section>
+
+      <section class="section-contact">
+  <div class="contact__container">
+    <div class="contact__container__header">
+      <a href="#" class="contact__container__header-link">Contact</a>
+      <h3 class="contact__container__header-title">Get in Touch</h3>
+    </div>
     
-</body>
+    <div class="contact__container__content">
+      <div class="contact__container__content__info">
+        
+        <div class="contact__container__content__info-item">
+          <div class="contact__container__content__info-item-icon">
+            <img src="assets/phone.png" alt="">
+          </div>
+          <div class="contact__container__content-item-details">
+            <h3 class="contact__container__content-item-details--title">Phone number</h3>
+            <p class="contact__container__content-item-details--desc">+8801284593, 01239-42000702-9611936</p>
+          </div>
+        </div>
+        
+        <div class="contact__container__content__info-item">
+          <div class="contact__container__content__info-item-icon">
+            <img src="assets/email.png" alt="">
+          </div>
+          <div class="contact__container__content-item-details">
+            <h3 class="contact__container__content-item-details--title">Email Address</h3>
+            <p class="contact__container__content-item-details--desc">sahjahansagor2020@.com sahjahansagor3020@.com</p>
+          </div>
+        </div>
+        
+        <div class="contact__container__content__info-item">
+          <div class="contact__container__content__info-item-icon">
+            <img src="assets/pin.png" alt="">
+          </div>
+          <div class="contact__container__content-item-details">
+            <h3 class="contact__container__content-item-details--title">Office address</h3>
+            <p class="contact__container__content-item-details--desc">Suite 1307, Tropical Center 218 New Elephant Road,</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact__container__content__form">
+        <h3 class="contact__container__content__form__title">Send Message</h3>
+        <form class="contact__container__content__form__main" action="">
+          <div class="contact__container__content__form__main-row">
+            <div class="contact__container__content__form__main-row-group">
+              <input class="contact__container__content__form__main-row--input" type="text" placeholder="Your name">
+            </div>
+            <div class="contact__container__content__form__main-row-group">
+              <input class="contact__container__content__form__main-row--input" type="email" placeholder="Your email">
+            </div>
+          </div>
+          <div class="contact__container__content__form__main-message">
+            <textarea class="contact__container__content__form__main-message--area" placeholder="Your message"></textarea>
+          </div>
+          <button type="submit" class="contact__container__content__form__main-btn">Submit message</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="contact__container__map">
+      <img class="contact__container__map" src="assets/map.jpg" alt="Office location map">
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer>
+      <p class="footer-text">All Right Reserved. Designed and Developed by LabArtisan</p>
+    </footer>
+  </body>
 </html>
